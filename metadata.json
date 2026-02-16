@@ -1,0 +1,7 @@
+{
+  "name": "Copy of BugMaster - Enterprise QA Suite",
+  "description": "A comprehensive bug tracking and test management platform featuring requirement traceability, automated duplicate bug detection, and real-time QA analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
